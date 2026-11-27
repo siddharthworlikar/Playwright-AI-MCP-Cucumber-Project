@@ -1,0 +1,24 @@
+{
+  "name": "new-plywright-project",
+  "version": "1.0.0",
+  "description": "Playwright Cucumber automation for Scripted QA",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test:home-shopping",
+    "test:home-shopping": "ts-node runner.ts features/home-shopping-navigation.feature",
+    "test:cart": "ts-node runner.ts features/cart.feature",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "playwright": "^1.65.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}

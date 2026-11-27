@@ -1,0 +1,618 @@
+[
+  {
+    "description": "  As a customer\n  I want to review and manage my cart\n  So that I can place an order confidently",
+    "elements": [
+      {
+        "description": "",
+        "id": "cart-page-core-functionality;empty-cart-displays-its-state-and-returns-to-shopping",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Empty cart displays its state and returns to Shopping",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 537851799
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 684416400
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "I am signed in on the Scripted QA home page",
+            "match": {
+              "location": "step-definitions\\home-shopping-navigation.steps.ts:4"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 101043800
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I open the Cart page",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 50949500
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "the Cart page displays its empty state",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:9"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 59695600
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "I return to Shopping from the Cart",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:13"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 12929600
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "the browser path is \"/shopping\"",
+            "match": {
+              "location": "step-definitions\\home-shopping-navigation.steps.ts:24"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 47009399
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "at least one product is available in the catalog",
+            "match": {
+              "location": "step-definitions\\home-shopping-navigation.steps.ts:32"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 301838300
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@sanity",
+            "line": 6
+          },
+          {
+            "name": "@regression",
+            "line": 6
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "cart-page-core-functionality;cart-item-prices-and-grand-total-are-correct",
+        "keyword": "Scenario",
+        "line": 16,
+        "name": "Cart item prices and grand total are correct",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 567428899
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 567192399
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 17,
+            "name": "I am signed in on the Scripted QA home page",
+            "match": {
+              "location": "step-definitions\\home-shopping-navigation.steps.ts:4"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 407500500
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "I add \"Apple\" and \"Mango\" to the cart",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:17"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 61025200
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "I open Checkout Items",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:31"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 58756999
+            },
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "product",
+                      "unit price",
+                      "quantity",
+                      "line total"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Apple",
+                      "$2.20",
+                      "x1",
+                      "$2.20"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Mango",
+                      "$1.00",
+                      "x1",
+                      "$1.00"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "the bill lists these products:",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:35"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 5408999
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 24,
+            "name": "the cart grand total is \"$3.20\"",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:58"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 28945000
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 25,
+            "name": "the cart management controls are available",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:65"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 297632200
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 15
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "cart-page-core-functionality;clearing-the-cart-restores-the-empty-state",
+        "keyword": "Scenario",
+        "line": 28,
+        "name": "Clearing the cart restores the empty state",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 570521600
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 624579200
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 29,
+            "name": "I am signed in on the Scripted QA home page",
+            "match": {
+              "location": "step-definitions\\home-shopping-navigation.steps.ts:4"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 442800999
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 30,
+            "name": "I add \"Apple\" and \"Mango\" to the cart",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:17"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 94526499
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 31,
+            "name": "I open Checkout Items",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:31"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 79786399
+            },
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "product",
+                      "unit price",
+                      "quantity",
+                      "line total"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Apple",
+                      "$2.20",
+                      "x1",
+                      "$2.20"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Mango",
+                      "$1.00",
+                      "x1",
+                      "$1.00"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Then ",
+            "line": 32,
+            "name": "the bill lists these products:",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:35"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 7550400
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 36,
+            "name": "the cart grand total is \"$3.20\"",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:58"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 39608900
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 37,
+            "name": "I clear the cart",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:73"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 35425300
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 38,
+            "name": "the Cart page displays its empty state",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:9"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 292014499
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 27
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "cart-page-core-functionality;placing-an-order-displays-a-success-confirmation",
+        "keyword": "Scenario",
+        "line": 41,
+        "name": "Placing an order displays a success confirmation",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 541575000
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 651880499
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 42,
+            "name": "I am signed in on the Scripted QA home page",
+            "match": {
+              "location": "step-definitions\\home-shopping-navigation.steps.ts:4"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 303714699
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 43,
+            "name": "I add \"Apple\" to the cart",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:26"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 136928900
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 44,
+            "name": "I open Checkout Items",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:31"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 52717199
+            },
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "product",
+                      "unit price",
+                      "quantity",
+                      "line total"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Apple",
+                      "$2.20",
+                      "x1",
+                      "$2.20"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Then ",
+            "line": 45,
+            "name": "the bill lists these products:",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:35"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 5044399
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 48,
+            "name": "the cart grand total is \"$2.20\"",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:58"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 10881499
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 49,
+            "name": "the Place Order control is enabled",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:69"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 44527600
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 50,
+            "name": "I place the order",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:77"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 29420000
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 51,
+            "name": "the order confirmation is displayed",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:81"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 43298299
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 52,
+            "name": "I return to Shopping from the Cart",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:13"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 7164300
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 53,
+            "name": "the browser path is \"/shopping\"",
+            "match": {
+              "location": "step-definitions\\home-shopping-navigation.steps.ts:24"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 28143000
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 54,
+            "name": "at least one product is available in the catalog",
+            "match": {
+              "location": "step-definitions\\home-shopping-navigation.steps.ts:32"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 311965799
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@sanity",
+            "line": 40
+          },
+          {
+            "name": "@regression",
+            "line": 40
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "cart-page-core-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Cart page core functionality",
+    "tags": [],
+    "uri": "features\\cart.feature"
+  }
+]

@@ -1,0 +1,19 @@
+- generic [ref=e118]:
+  - img "Login Background"
+  - generic [ref=e119]:
+    - generic [ref=e120]: Scripted QA
+    - generic [ref=e121]: Your QA Automation Playground
+  - generic [ref=e122]:
+    - generic [ref=e123]:
+      - paragraph [ref=e124]: Credentials
+      - generic [ref=e125]:
+        - generic [ref=e126]:
+          - text: "User:"
+          - strong [ref=e127]: admin
+        - generic [ref=e128]:
+          - text: "Pass:"
+          - strong [ref=e129]: Pass@9211
+    - heading "Sign In" [level=1] [ref=e130]
+    - textbox "Username" [ref=e131]
+    - textbox "Password" [ref=e132]
+    - button "Sign In" [ref=e133] [cursor=pointer]
